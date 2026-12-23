@@ -1,11 +1,12 @@
+import Logo from './Logo';
 import SearchBar from './SearchBar';
 
 export default function Header({ onSearch, onCart, count }) {
   return (
     <header>
-      <h1>Basket</h1>
+      <Logo />
       <SearchBar onSearch={onSearch} />
-      <button className="primary" onClick={onCart}>Cart ({count})</button>
+      <button className="primary" onClick={onCart}>🛒 Cart ({count})</button>
     </header>
   );
 }

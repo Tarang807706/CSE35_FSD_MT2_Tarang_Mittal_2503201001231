@@ -22,4 +22,6 @@ export const api = {
   clear: () => request('/cart', 'DELETE'),
 };
 
-export const money = (n) => '$' + Number(n).toFixed(2);
+const USD_TO_INR = 92; // change this to update the rate
+const rupees = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR' });
+export const money = (usd) => rupees.format(usd * USD_TO_INR);

@@ -31,3 +31,15 @@ dialog { width:min(92vw, 28rem); border:0; border-radius:10px; }
   .cart-open { grid-template-columns:1fr; }
   .cart { position:fixed; inset:0; max-height:none; border-radius:0; z-index:3; }
 }
+/* New theme */
+:root { --ink:#2b1650; --bg:#f4f2fb; --accent:#6c2bd9; --line:#ddd6ee; }
+header { background:#2b1650; border-bottom-color:#ffb320; }
+.logo { display:flex; align-items:center; gap:.5rem; color:#fff; }
+header input { border-radius:999px; padding-inline:1.1rem; }
+header button.primary { background:#ffb320; border-color:#ffb320; color:#2b1650; font-weight:700; }
+button { border-radius:999px; }
+.image { border-radius:8px; background:#f7f5fc; }
+.card { border:1px solid var(--line); transition:transform .15s, box-shadow .15s; }
+.card:hover { transform:translateY(-3px); box-shadow:0 8px 20px #2b165022; }
+.card p strong { display:block; font-size:1.25rem; }
+.card small { color:#0a7a45; font-weight:600; }
